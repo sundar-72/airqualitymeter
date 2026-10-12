@@ -1,0 +1,9 @@
+{
+  "name": "Air Quality Meter",
+  "description": "Real-time air quality check with unhealthy pollution alerts and AI health advisories.",
+  "requestFramePermissions": [
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_COARSE_LOCATION"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
